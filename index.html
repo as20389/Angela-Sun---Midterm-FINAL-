@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.10/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.10/lib/addons/p5.sound.min.js"></script>
+    <meta charset="utf-8" />
+    <style>
+      body {
+        margin: 0;
+        text-align: center;
+        color: white;
+        font-family: "Poppins", Arial, sans-serif;
+        background: linear-gradient(to bottom, #001f3f, #003366);
+      }
+
+      h1 {
+        margin-top: 80px;
+        font-size: 2.5em;
+        letter-spacing: 1px;
+      }
+
+      p {
+        font-size: 1.1em;
+        margin-bottom: 30px;
+      }
+
+      .button-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      button {
+        background-color: white;
+        color: #001f3f;
+        border: none;
+        padding: 10px 20px;
+        margin: 10px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: bold;
+        transition: 0.2s;
+      }
+
+      button:hover {
+        background-color: lightblue;
+        transform: scale(1.05);
+      }
+
+      canvas {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: -1;
+      }
+    </style>
+  </head>
+  
+  <body>
+    <h1>WELCOME TO MY PAGE</h1>
+    <p>What's up y'all! This is my midterm project!!</p>
+
+    <div class="button-container">
+      <a href="page1.html" ><button>MOSAIC</button></a>
+      <a href="page2.html"><button>PIANO</button></a>
+      <a href="page3.html"><button>DISCO PARTY</button></a>
+    </div>
+
+    <script src="sketch.js"></script>
+  </body>
+</html>
